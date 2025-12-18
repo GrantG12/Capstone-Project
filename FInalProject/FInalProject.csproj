@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{4964F0EB-445E-422D-8BCC-A20DB6524AA5}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>FInalProject</RootNamespace>
+    <AssemblyName>FInalProject</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AdminClassroomManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminClassroomManagement.Designer.cs">
+      <DependentUpon>AdminClassroomManagement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminCourseMan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminCourseMan.Designer.cs">
+      <DependentUpon>AdminCourseMan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminCourseSectionManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminCourseSectionManagement.Designer.cs">
+      <DependentUpon>AdminCourseSectionManagement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminEnrollmentManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminEnrollmentManagement.Designer.cs">
+      <DependentUpon>AdminEnrollmentManagement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminPrerequisitesManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminPrerequisitesManagement.Designer.cs">
+      <DependentUpon>AdminPrerequisitesManagement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminProgramManagement.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminProgramManagement.Designer.cs">
+      <DependentUpon>AdminProgramManagement.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminUserMan.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminUserMan.Designer.cs">
+      <DependentUpon>AdminUserMan.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AdminLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AdminLogin.Designer.cs">
+      <DependentUpon>AdminLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DataImporter.cs" />
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ImportingCVSToDatabase.cs" />
+    <Compile Include="InstructorLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="InstructorLogin.Designer.cs">
+      <DependentUpon>InstructorLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="NavigationClass.cs" />
+    <Compile Include="NewInstructorPassword.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="NewInstructorPassword.Designer.cs">
+      <DependentUpon>NewInstructorPassword.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PasswordHasher.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="StudentEnrollmentForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StudentEnrollmentForm.Designer.cs">
+      <DependentUpon>StudentEnrollmentForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StudentLogin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StudentLogin.Designer.cs">
+      <DependentUpon>StudentLogin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StudentVIewPrerequisites.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StudentVIewPrerequisites.Designer.cs">
+      <DependentUpon>StudentVIewPrerequisites.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StudentViewSchedule.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="StudentViewSchedule.Designer.cs">
+      <DependentUpon>StudentViewSchedule.cs</DependentUpon>
+    </Compile>
+    <Compile Include="_SSS_FINAL_PROJECTDataSet.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>_SSS_FINAL_PROJECTDataSet.xsd</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AdminClassroomManagement.resx">
+      <DependentUpon>AdminClassroomManagement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminCourseMan.resx">
+      <DependentUpon>AdminCourseMan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminCourseSectionManagement.resx">
+      <DependentUpon>AdminCourseSectionManagement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminEnrollmentManagement.resx">
+      <DependentUpon>AdminEnrollmentManagement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminPrerequisitesManagement.resx">
+      <DependentUpon>AdminPrerequisitesManagement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminProgramManagement.resx">
+      <DependentUpon>AdminProgramManagement.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminUserMan.resx">
+      <DependentUpon>AdminUserMan.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AdminLogin.resx">
+      <DependentUpon>AdminLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InstructorLogin.resx">
+      <DependentUpon>InstructorLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="NewInstructorPassword.resx">
+      <DependentUpon>NewInstructorPassword.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="StudentEnrollmentForm.resx">
+      <DependentUpon>StudentEnrollmentForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StudentLogin.resx">
+      <DependentUpon>StudentLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StudentVIewPrerequisites.resx">
+      <DependentUpon>StudentVIewPrerequisites.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="StudentViewSchedule.resx">
+      <DependentUpon>StudentViewSchedule.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <None Include="Resources\RAW DATA.csv" />
+    <None Include="_SSS_FINAL_PROJECTDataSet.xsc">
+      <DependentUpon>_SSS_FINAL_PROJECTDataSet.xsd</DependentUpon>
+    </None>
+    <None Include="_SSS_FINAL_PROJECTDataSet.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>_SSS_FINAL_PROJECTDataSet.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="_SSS_FINAL_PROJECTDataSet.xss">
+      <DependentUpon>_SSS_FINAL_PROJECTDataSet.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Schedule and Catalog - Dashboard - SSS %28USERS%29.csv">
+      <CopyToOutputDirectory>Always</CopyToOutputDirectory>
+    </None>
+    <None Include="SSS_Full_Logo.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Gemini_Generated_Image_pyhk1rpyhk1rpyhk.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="SSS_Background.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Background%281%29.png" />
+    <Content Include="Resources\Background%281%29.png" />
+    <Content Include="SSS-FINAL-PROJECT.mdf">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Content Include="SSS-FINAL-PROJECT_log.ldf">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+      <DependentUpon>SSS-FINAL-PROJECT.mdf</DependentUpon>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.7.2">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4.7.2 %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
